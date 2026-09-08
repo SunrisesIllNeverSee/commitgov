@@ -28,7 +28,6 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Security :: Cryptography",
-    "Framework :: MCP",
 ]
 
 # Core has zero required third-party deps — stdlib only.

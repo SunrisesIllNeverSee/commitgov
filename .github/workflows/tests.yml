@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   python:
-    uses: SunrisesIllNeverSee/.github/.github/workflows/python-check.yml@ci/python-check
+    uses: SunrisesIllNeverSee/.github/.github/workflows/python-check.yml@main
     with:
       python-version: '3.13'
       install: -e '.[all,dev]'

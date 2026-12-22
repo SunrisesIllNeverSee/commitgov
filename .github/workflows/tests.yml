@@ -1,0 +1,17 @@
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    uses: SunrisesIllNeverSee/.github/.github/workflows/python-check.yml@main
+    with:
+      python-version: '3.13'
+      install: -e '.[all,dev]'
